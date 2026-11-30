@@ -2197,3 +2197,137 @@ const translations = {
     if (sec.cta) Object.assign(translations[lang].cta, sec.cta);
   });
 })();
+
+
+// Localized Help Center (/contact) and GDPR Guidance (/delete-account) keys across all 6 locales
+(function() {
+  const extraPageContent = {
+    fr: {
+      contactPage: {
+        helpTitle: "Centre d'aide rapide & Dépannage Trotkin",
+        help1Title: "Cercle de Garde & @handle",
+        help1Body: "Vérifiez que votre proche ou dog-sitter a bien créé son profil Trotkin et choisi son identifiant @handle. Vous pouvez ajuster ses permissions (Co-Gardien, Dog-Sitter, Observateur) à tout moment depuis l'écran Mes Chiens.",
+        help2Title: "Synchronisation hors-ligne",
+        help2Body: "Les promenades, besoins, repas et prises d'eau enregistrés sans réseau sont conservés localement sur votre téléphone Android et envoyés automatiquement vers le cloud dès le retour d'une connexion Wi-Fi ou 4G/5G.",
+        help3Title: "Signaler un bug Android",
+        help3Body: "Pour un diagnostic rapide, précisez le modèle de votre smartphone, votre version d'Android (8.0 à 15) et l'écran concerné (Tableau de bord, Rappels de vaccins, Hydratation ou Historique)."
+      },
+      deletePage: {
+        guideTitle: "Bon à savoir avant de supprimer votre compte Trotkin",
+        guide1Title: "Export du carnet de vaccins",
+        guide1Body: "Avant d'effacer définitivement votre profil, pensez à sauvegarder ou exporter le carnet de vaccination, les numéros de lot et l'historique médical de votre chien afin de les conserver pour votre vétérinaire.",
+        guide2Title: "Impact sur le Cercle de Garde",
+        guide2Body: "Si vous partagez le suivi d'un chien avec un Co-Gardien dans votre Cercle de Garde familial, la suppression de votre compte retire uniquement votre accès personnel ; transférez le rôle principal si d'autres proches continuent le suivi.",
+        guide3Title: "Vérification & Délai RGPD",
+        guide3Body: "Par sécurité, toute demande web est confirmée par e-mail avec l'adresse liée au compte Firebase/Supabase. L'effacement effectif intervient sous 7 jours maximum, suivi d'une confirmation écrite."
+      }
+    },
+    en: {
+      contactPage: {
+        helpTitle: "Quick Help Center & Trotkin Troubleshooting",
+        help1Title: "Care Circle & @handle Invites",
+        help1Body: "Make sure your family member or dog sitter has created a Trotkin account and chosen their @handle. You can update their role (Co-Guardian, Dog Sitter, or Observer) anytime from the Dog Profile screen.",
+        help2Title: "Offline Sync & Recovery",
+        help2Body: "Walks, puppy potty logs, meals, and water entries recorded offline are safely stored on your Android device and automatically synced to the cloud as soon as Wi-Fi or cellular data reconnects.",
+        help3Title: "Report an Android Issue",
+        help3Body: "For faster assistance, include your smartphone model, Android version (8.0–15), and the screen involved (Dashboard, Vaccine Booklet, Hydration Bowl, or Timeline)."
+      },
+      deletePage: {
+        guideTitle: "Important Notes Before Deleting Your Trotkin Account",
+        guide1Title: "Save Your Vaccine Booklet First",
+        guide1Body: "Before permanent erasure, remember to save or export your dog's vaccination dates, batch numbers, and weight history so you retain a copy for your veterinarian.",
+        guide2Title: "Care Circle & Co-Guardians",
+        guide2Body: "If you share a dog profile with a Co-Guardian in your family Care Circle, deleting your account removes only your personal access; transfer primary ownership if other household members still track the dog.",
+        guide3Title: "Verification & 7-Day SLA",
+        guide3Body: "For your security, web deletion requests are verified via the email address linked to your Firebase/Supabase account. Permanent deletion completes within 7 days with written confirmation."
+      }
+    },
+    es: {
+      contactPage: {
+        helpTitle: "Centro de Ayuda Rápida y Solución de Problemas",
+        help1Title: "Círculo de Cuidado y @handle",
+        help1Body: "Asegúrate de que tu familiar o cuidador haya creado su perfil en Trotkin con su @handle. Puedes cambiar sus permisos (Co-Guardián, Cuidador u Observador) en cualquier momento.",
+        help2Title: "Sincronización sin conexión",
+        help2Body: "Los paseos, necesidades, comidas y agua registrados sin internet se guardan localmente en tu Android y se sincronizan automáticamente al reconectarse.",
+        help3Title: "Reportar un problema en Android",
+        help3Body: "Para una respuesta más rápida, indica el modelo de tu teléfono, versión de Android (8.0–15) y la pantalla afectada."
+      },
+      deletePage: {
+        guideTitle: "Información importante antes de eliminar tu cuenta",
+        guide1Title: "Guarda la cartilla de vacunas",
+        guide1Body: "Antes de borrar tu perfil de forma irreversible, recuerda guardar o exportar las fechas de vacunas, lotes e historial veterinario de tu perro.",
+        guide2Title: "Impacto en el Círculo de Cuidado",
+        guide2Body: "Si compartes el perfil con un Co-Guardián, eliminar tu cuenta solo revoca tu acceso personal; transfiere la titularidad si otros familiares continúan usando la app.",
+        guide3Title: "Verificación y plazo RGPD",
+        guide3Body: "Toda solicitud web se verifica con el correo vinculado a tu cuenta y se ejecuta de forma definitiva en un plazo máximo de 7 días."
+      }
+    },
+    de: {
+      contactPage: {
+        helpTitle: "Schnellhilfe & Fehlerbehebung für Trotkin",
+        help1Title: "Pflegekreis & @handle-Einladungen",
+        help1Body: "Stellen Sie sicher, dass Ihr Familienmitglied oder Hundesitter ein Trotkin-Konto mit eigenem @handle erstellt hat. Rollen (Co-Halter, Hundesitter, Beobachter) sind jederzeit anpassbar.",
+        help2Title: "Offline-Synchronisation",
+        help2Body: "Gassi-Runden, Stubenreinheit-Einträge, Mahlzeiten und Wasser werden lokal auf Ihrem Android-Gerät gespeichert und bei bestehender Internetverbindung automatisch synchronisiert.",
+        help3Title: "Android-Problem melden",
+        help3Body: "Für schnelle Hilfe nennen Sie bitte Ihr Smartphone-Modell, die Android-Version (8.0–15) und den betroffenen Bereich."
+      },
+      deletePage: {
+        guideTitle: "Wichtige Hinweise vor der Kontolöschung",
+        guide1Title: "Impfpass vorab sichern",
+        guide1Body: "Sichern oder exportieren Sie vor der endgültigen Löschung alle Impfdaten, Chargennummern und Gewichtskurven Ihres Hundes für Ihren Tierarzt.",
+        guide2Title: "Auswirkung auf den Pflegekreis",
+        guide2Body: "Wenn Sie einen Hund mit einem Co-Halter teilen, entfernt die Löschung nur Ihren persönlichen Zugang. Übertragen Sie bei Bedarf vorab die Hauptverwaltung.",
+        guide3Title: "Prüfung & 7-Tage-Frist",
+        guide3Body: "Web-Löschanträge werden zur Sicherheit per E-Mail bestätigt und innerhalb von maximal 7 Tagen vollständig durchgeführt."
+      }
+    },
+    it: {
+      contactPage: {
+        helpTitle: "Centro Assistenza Rapida & Risoluzione Problemi",
+        help1Title: "Cerchia di Cura e @handle",
+        help1Body: "Assicurati che il familiare o il dog sitter abbia creato un profilo Trotkin con il proprio @handle. Puoi modificare i permessi (Co-Custode, Dog Sitter, Osservatore) in qualsiasi momento.",
+        help2Title: "Sincronizzazione offline",
+        help2Body: "Passeggiate, bisogni, pasti e acqua registrati offline vengono salvati sul dispositivo Android e sincronizzati automaticamente al ritorno della connessione.",
+        help3Title: "Segnalare un problema Android",
+        help3Body: "Per un supporto più rapido, indica il modello di smartphone, la versione di Android (8.0–15) e la schermata interessata."
+      },
+      deletePage: {
+        guideTitle: "Informazioni utili prima di eliminare l'account",
+        guide1Title: "Esporta il libretto vaccini",
+        guide1Body: "Prima dell'eliminazione definitiva, salva una copia delle date dei vaccini, dei numeri di lotto e della storia clinica del tuo cane per il veterinario.",
+        guide2Title: "Impatto sulla Cerchia di Cura",
+        guide2Body: "Se condividi il profilo con un Co-Custode, la chiusura del tuo account rimuove solo il tuo accesso personale; trasferisci il ruolo principale se altri continuano a usarlo.",
+        guide3Title: "Verifica e tempi GDPR",
+        guide3Body: "Per sicurezza ogni richiesta web viene verificata via e-mail ed eseguita entro un massimo di 7 giorni con conferma scritta."
+      }
+    },
+    pt: {
+      contactPage: {
+        helpTitle: "Central de Ajuda Rápida e Solução de Problemas",
+        help1Title: "Círculo de Cuidado e @handle",
+        help1Body: "Verifique se seu familiar ou dog sitter criou uma conta no Trotkin e escolheu um @handle. Você pode ajustar permissões (Co-Guardião, Dog Sitter, Observador) a qualquer momento.",
+        help2Title: "Sincronização offline",
+        help2Body: "Passeios, registros de xixi, refeições e água salvos sem internet ficam guardados no seu Android e sincronizam automaticamente quando a conexão voltar.",
+        help3Title: "Relatar um problema no Android",
+        help3Body: "Para agilizar o suporte, informe o modelo do aparelho, a versão do Android (8.0–15) e a tela em questão."
+      },
+      deletePage: {
+        guideTitle: "Antes de excluir sua conta do Trotkin",
+        guide1Title: "Salve a carteira de vacinas",
+        guide1Body: "Antes da exclusão definitiva, lembre-se de salvar ou exportar as datas de vacinação, lotes e histórico de peso do seu cão para o veterinário.",
+        guide2Title: "Impacto no Círculo de Cuidado",
+        guide2Body: "Se você compartilha o perfil com um Co-Guardião, excluir sua conta remove apenas seu acesso pessoal; transfira a titularidade principal se outros continuarem usando.",
+        guide3Title: "Verificação e prazo LGPD/RGPD",
+        guide3Body: "Por segurança, solicitações via web são confirmadas pelo e-mail vinculado à conta e concluídas em até 7 dias."
+      }
+    }
+  };
+
+  Object.keys(extraPageContent).forEach(function(lang) {
+    if (!translations[lang]) return;
+    const ex = extraPageContent[lang];
+    if (ex.contactPage) Object.assign(translations[lang].contactPage, ex.contactPage);
+    if (ex.deletePage) Object.assign(translations[lang].deletePage, ex.deletePage);
+  });
+})();

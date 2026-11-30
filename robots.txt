@@ -1,17 +1,21 @@
 # Trotkin Companion — robots.txt for Google Search Console & Google AdMob
 User-agent: *
+Disallow: /cdn-cgi/
 Allow: /
 Allow: /app-ads.txt
 Allow: /sitemap.xml
 
 User-agent: Googlebot
+Disallow: /cdn-cgi/
 Allow: /
 
 User-agent: Mediapartners-Google
+Disallow: /cdn-cgi/
 Allow: /
 Allow: /app-ads.txt
 
 User-agent: AdsBot-Google
+Disallow: /cdn-cgi/
 Allow: /
 Allow: /app-ads.txt
 

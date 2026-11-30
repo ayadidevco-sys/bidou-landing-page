@@ -1,3 +1,8 @@
+# Domain canonicalization (www -> apex & http -> https)
+https://www.trotkin.com/*  https://trotkin.com/:splat  301
+http://www.trotkin.com/*   https://trotkin.com/:splat  301
+http://trotkin.com/*       https://trotkin.com/:splat  301
+
 # Cloudflare Pages clean URL & localized slug redirects for Trotkin
 /privacy-policy       /privacy        301
 /confidentialite      /privacy        301
