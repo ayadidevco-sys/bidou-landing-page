@@ -12,6 +12,10 @@ const entries = [
   'delete-account.html',
   'terms.html',
   'contact.html',
+  'dog-water-calculator.html',
+  'puppy-potty-training.html',
+  'dog-vaccination-schedule.html',
+  'dog-sitter-checklist.html',
   'app-ads.txt',
   'robots.txt',
   'sitemap.xml',
@@ -23,6 +27,7 @@ const entries = [
   '_redirects',
   '_headers',
   'translations.js',
+  'guides-translations.js',
   'images',
 ];
 
@@ -47,48 +52,50 @@ function lookup(obj, dotPath) {
   return dotPath.split('.').reduce((o, k) => (o == null ? undefined : o[k]), obj);
 }
 
-function preRenderLocalePage(baseHtml, t, lang) {
+function applyCommonTags(html, t) {
+  // Pre-render data-i18n innerHTML
+  html = html.replace(
+    /<([a-z0-9]+)([^>]*?\bdata-i18n="([^"]+)"[^>]*)>([\s\S]*?)<\/\1>/gi,
+    (full, tag, attrs, key) => {
+      const val = lookup(t, key);
+      return typeof val === 'string' ? `<${tag}${attrs}>${val}</${tag}>` : full;
+    }
+  );
+  // Pre-render data-i18n-href
+  html = html.replace(
+    /href="[^"]*"([^>]*?\bdata-i18n-href="([^"]+)")/gi,
+    (full, rest, key) => {
+      const val = lookup(t, key);
+      return typeof val === 'string' ? `href="${escapeHtmlAttr(val)}"${rest}` : full;
+    }
+  );
+  // Pre-render data-i18n-alt
+  html = html.replace(
+    /alt="[^"]*"([^>]*?\bdata-i18n-alt="([^"]+)")/gi,
+    (full, rest, key) => {
+      const val = lookup(t, key);
+      return typeof val === 'string' ? `alt="${escapeHtmlAttr(val)}"${rest}` : full;
+    }
+  );
+  return html;
+}
+
+function preRenderHomePage(baseHtml, t, lang) {
   const canonicalUrl = `https://trotkin.com/${lang}`;
   const seoTitle = t.seo?.title || 'Trotkin: Dog Care & Health Log';
   const seoDesc = t.seo?.description || '';
 
   let html = baseHtml;
-
-  // 1. <html lang="...">
   html = html.replace(/<html lang="[^"]*"/, `<html lang="${lang}"`);
-
-  // 2. <title>, <meta name="description">, <link rel="canonical">, OG & Twitter meta
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtmlAttr(seoTitle)}</title>`);
-  html = html.replace(
-    /<meta name="description" content="[^"]*"\/>/,
-    `<meta name="description" content="${escapeHtmlAttr(seoDesc)}"/>`
-  );
-  html = html.replace(
-    /<link rel="canonical" href="[^"]*"\/>/,
-    `<link rel="canonical" href="${canonicalUrl}"/>`
-  );
-  html = html.replace(
-    /<meta property="og:title" content="[^"]*"\/>/,
-    `<meta property="og:title" content="${escapeHtmlAttr(seoTitle)}"/>`
-  );
-  html = html.replace(
-    /<meta property="og:description" content="[^"]*"\/>/,
-    `<meta property="og:description" content="${escapeHtmlAttr(seoDesc)}"/>`
-  );
-  html = html.replace(
-    /<meta property="og:url" content="[^"]*"\/>/,
-    `<meta property="og:url" content="${canonicalUrl}"/>`
-  );
-  html = html.replace(
-    /<meta name="twitter:title" content="[^"]*"\/>/,
-    `<meta name="twitter:title" content="${escapeHtmlAttr(seoTitle)}"/>`
-  );
-  html = html.replace(
-    /<meta name="twitter:description" content="[^"]*"\/>/,
-    `<meta name="twitter:description" content="${escapeHtmlAttr(seoDesc)}"/>`
-  );
+  html = html.replace(/<meta name="description" content="[^"]*"\/>/, `<meta name="description" content="${escapeHtmlAttr(seoDesc)}"/>`);
+  html = html.replace(/<link rel="canonical" href="[^"]*"\/>/, `<link rel="canonical" href="${canonicalUrl}"/>`);
+  html = html.replace(/<meta property="og:title" content="[^"]*"\/>/, `<meta property="og:title" content="${escapeHtmlAttr(seoTitle)}"/>`);
+  html = html.replace(/<meta property="og:description" content="[^"]*"\/>/, `<meta property="og:description" content="${escapeHtmlAttr(seoDesc)}"/>`);
+  html = html.replace(/<meta property="og:url" content="[^"]*"\/>/, `<meta property="og:url" content="${canonicalUrl}"/>`);
+  html = html.replace(/<meta name="twitter:title" content="[^"]*"\/>/, `<meta name="twitter:title" content="${escapeHtmlAttr(seoTitle)}"/>`);
+  html = html.replace(/<meta name="twitter:description" content="[^"]*"\/>/, `<meta name="twitter:description" content="${escapeHtmlAttr(seoDesc)}"/>`);
 
-  // 3. Localized JSON-LD block
   html = html.replace(
     /<script type="application\/ld\+json">([\s\S]*?)<\/script>/,
     (_, rawJson) => {
@@ -103,12 +110,7 @@ function preRenderLocalePage(baseHtml, t, lang) {
             } else if (node['@type'] === 'WebSite') {
               node.url = canonicalUrl;
             } else if (node['@type'] === 'FAQPage' && Array.isArray(node.mainEntity) && t.faq) {
-              const keys = [
-                ['q1', 'a1'],
-                ['q2', 'a2'],
-                ['q3', 'a3'],
-                ['q4', 'a4'],
-              ];
+              const keys = [['q1', 'a1'], ['q2', 'a2'], ['q3', 'a3'], ['q4', 'a4']];
               node.mainEntity.forEach((item, idx) => {
                 const pair = keys[idx];
                 if (pair && t.faq[pair[0]] && t.faq[pair[1]]) {
@@ -126,25 +128,72 @@ function preRenderLocalePage(baseHtml, t, lang) {
     }
   );
 
-  // 4. Pre-render data-i18n element text content (all data-i18n tags in index.html are non-nested leaf elements)
+  return applyCommonTags(html, t);
+}
+
+function preRenderGuidePage(baseHtml, t, lang, slug, guideKey) {
+  const g = t[guideKey] || {};
+  const canonicalUrl = `https://trotkin.com/${lang}/${slug}`;
+  const homePath = lang === 'fr' ? '/' : `/${lang}`;
+  const homeUrl = lang === 'fr' ? 'https://trotkin.com/' : `https://trotkin.com/${lang}`;
+  const seoTitle = g.seoTitle || g.h1 || 'Trotkin';
+  const seoDesc = g.seoDesc || g.subtitle || '';
+
+  let html = baseHtml;
+  html = html.replace(/<html lang="[^"]*"/, `<html lang="${lang}"`);
+  html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtmlAttr(seoTitle)}</title>`);
+  html = html.replace(/<meta name="description" content="[^"]*"\/>/, `<meta name="description" content="${escapeHtmlAttr(seoDesc)}"/>`);
+  html = html.replace(/<link rel="canonical" href="[^"]*"\/>/, `<link rel="canonical" href="${canonicalUrl}"/>`);
+  html = html.replace(/<meta property="og:title" content="[^"]*"\/>/, `<meta property="og:title" content="${escapeHtmlAttr(seoTitle)}"/>`);
+  html = html.replace(/<meta property="og:description" content="[^"]*"\/>/, `<meta property="og:description" content="${escapeHtmlAttr(seoDesc)}"/>`);
+  html = html.replace(/<meta property="og:url" content="[^"]*"\/>/, `<meta property="og:url" content="${canonicalUrl}"/>`);
+  html = html.replace(/<meta name="twitter:title" content="[^"]*"\/>/, `<meta name="twitter:title" content="${escapeHtmlAttr(seoTitle)}"/>`);
+  html = html.replace(/<meta name="twitter:description" content="[^"]*"\/>/, `<meta name="twitter:description" content="${escapeHtmlAttr(seoDesc)}"/>`);
+
+  // Localized JSON-LD
   html = html.replace(
-    /<([a-z0-9]+)([^>]*?\bdata-i18n="([^"]+)"[^>]*)>([\s\S]*?)<\/\1>/gi,
-    (full, tag, attrs, key) => {
-      const val = lookup(t, key);
-      return typeof val === 'string' ? `<${tag}${attrs}>${val}</${tag}>` : full;
+    /<script type="application\/ld\+json">([\s\S]*?)<\/script>/,
+    (_, rawJson) => {
+      try {
+        const ld = JSON.parse(rawJson);
+        if (Array.isArray(ld['@graph'])) {
+          for (const node of ld['@graph']) {
+            if (node['@type'] === 'WebApplication') {
+              node.name = seoTitle;
+              node.description = seoDesc;
+              node.url = canonicalUrl;
+            } else if (node['@type'] === 'BreadcrumbList' && Array.isArray(node.itemListElement)) {
+              if (node.itemListElement[0]) node.itemListElement[0].item = homeUrl;
+              if (node.itemListElement[1]) {
+                node.itemListElement[1].name = seoTitle;
+                node.itemListElement[1].item = canonicalUrl;
+              }
+            } else if (node['@type'] === 'FAQPage' && Array.isArray(node.mainEntity)) {
+              const faqPairs = [['faq1Q', 'faq1A'], ['faq2Q', 'faq2A'], ['faq3Q', 'faq3A']];
+              node.mainEntity.forEach((item, idx) => {
+                const pair = faqPairs[idx];
+                if (pair && g[pair[0]] && g[pair[1]]) {
+                  item.name = g[pair[0]];
+                  if (item.acceptedAnswer) item.acceptedAnswer.text = g[pair[1]];
+                }
+              });
+            }
+          }
+        }
+        return `<script type="application/ld+json">${JSON.stringify(ld)}</script>`;
+      } catch {
+        return `<script type="application/ld+json">${rawJson}</script>`;
+      }
     }
   );
 
-  // 5. Pre-render data-i18n-alt attributes
-  html = html.replace(
-    /alt="[^"]*"([^>]*?\bdata-i18n-alt="([^"]+)")/gi,
-    (full, rest, key) => {
-      const val = lookup(t, key);
-      return typeof val === 'string' ? `alt="${escapeHtmlAttr(val)}"${rest}` : full;
-    }
-  );
+  // Update internal guide & home cross-links to stay inside this language
+  html = html.replace(/href="\/en"/g, `href="${homePath}"`);
+  for (const s of ['dog-water-calculator', 'puppy-potty-training', 'dog-vaccination-schedule', 'dog-sitter-checklist']) {
+    html = html.replace(new RegExp(`href="/${s}"`, 'g'), `href="/${lang}/${s}"`);
+  }
 
-  return html;
+  return applyCommonTags(html, t);
 }
 
 await rm(outDir, { recursive: true, force: true });
@@ -160,20 +209,41 @@ for (const entry of entries) {
   console.log(`[build] copied ${entry}`);
 }
 
-// Generate pre-rendered localized HTML pages (/en, /es, /de, /it, /pt) for clean Google indexing
 const baseHtml = await readFile(join(root, 'index.html'), 'utf8');
 const translationsCode = await readFile(join(root, 'translations.js'), 'utf8');
+const guidesTranslationsCode = await readFile(join(root, 'guides-translations.js'), 'utf8');
 const ctx = { window: {} };
 vm.createContext(ctx);
-vm.runInContext(translationsCode, ctx);
+vm.runInContext(`${translationsCode}\n${guidesTranslationsCode}`, ctx);
 const allTranslations = ctx.window.translations || {};
 
+// Pre-render homepages (/en, /es, /de, /it, /pt)
 for (const lang of ['en', 'es', 'de', 'it', 'pt']) {
   const t = allTranslations[lang];
   if (!t) continue;
-  const localizedHtml = preRenderLocalePage(baseHtml, t, lang);
+  const localizedHtml = preRenderHomePage(baseHtml, t, lang);
   await writeFile(join(outDir, `${lang}.html`), localizedHtml, 'utf8');
   console.log(`[build] pre-rendered ${lang}.html -> /${lang}`);
+}
+
+// Pre-render localized guide pages (/fr/*, /es/*, /de/*, /it/*, /pt/*)
+const guideSpecs = [
+  ['dog-water-calculator', 'waterGuide'],
+  ['puppy-potty-training', 'pottyGuide'],
+  ['dog-vaccination-schedule', 'vaccineGuide'],
+  ['dog-sitter-checklist', 'sitterGuide'],
+];
+
+for (const [slug, guideKey] of guideSpecs) {
+  const guideBase = await readFile(join(root, `${slug}.html`), 'utf8');
+  for (const lang of ['fr', 'es', 'de', 'it', 'pt']) {
+    const t = allTranslations[lang];
+    if (!t) continue;
+    await mkdir(join(outDir, lang), { recursive: true });
+    const localizedGuide = preRenderGuidePage(guideBase, t, lang, slug, guideKey);
+    await writeFile(join(outDir, lang, `${slug}.html`), localizedGuide, 'utf8');
+    console.log(`[build] pre-rendered ${lang}/${slug}.html -> /${lang}/${slug}`);
+  }
 }
 
 console.log(`[build] done -> ${relative(root, outDir) || 'dist'}/`);

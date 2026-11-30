@@ -25,110 +25,48 @@
     </image:image>
   </url>
 
-  <!-- English Landing Page -->
-  <url>
-    <loc>https://trotkin.com/en</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/en"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt"/>
-  </url>
+  <!-- Localized Homepages -->
+  <url><loc>https://trotkin.com/en</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/en"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt"/></url>
+  <url><loc>https://trotkin.com/es</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/en"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt"/></url>
+  <url><loc>https://trotkin.com/de</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/en"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt"/></url>
+  <url><loc>https://trotkin.com/it</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/en"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt"/></url>
+  <url><loc>https://trotkin.com/pt</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/en"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt"/></url>
 
-  <!-- Spanish Landing Page -->
-  <url>
-    <loc>https://trotkin.com/es</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/en"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt"/>
-  </url>
+  <!-- Interactive SEO Guide 1: Dog Water Intake Calculator -->
+  <url><loc>https://trotkin.com/dog-water-calculator</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-water-calculator"/></url>
+  <url><loc>https://trotkin.com/fr/dog-water-calculator</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-water-calculator"/></url>
+  <url><loc>https://trotkin.com/es/dog-water-calculator</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-water-calculator"/></url>
+  <url><loc>https://trotkin.com/de/dog-water-calculator</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-water-calculator"/></url>
+  <url><loc>https://trotkin.com/it/dog-water-calculator</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-water-calculator"/></url>
+  <url><loc>https://trotkin.com/pt/dog-water-calculator</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-water-calculator"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-water-calculator"/></url>
 
-  <!-- German Landing Page -->
-  <url>
-    <loc>https://trotkin.com/de</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/en"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt"/>
-  </url>
+  <!-- Interactive SEO Guide 2: Puppy Potty Training Schedule -->
+  <url><loc>https://trotkin.com/puppy-potty-training</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/puppy-potty-training"/></url>
+  <url><loc>https://trotkin.com/fr/puppy-potty-training</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/puppy-potty-training"/></url>
+  <url><loc>https://trotkin.com/es/puppy-potty-training</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/puppy-potty-training"/></url>
+  <url><loc>https://trotkin.com/de/puppy-potty-training</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/puppy-potty-training"/></url>
+  <url><loc>https://trotkin.com/it/puppy-potty-training</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/puppy-potty-training"/></url>
+  <url><loc>https://trotkin.com/pt/puppy-potty-training</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/puppy-potty-training"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/puppy-potty-training"/></url>
 
-  <!-- Italian Landing Page -->
-  <url>
-    <loc>https://trotkin.com/it</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/en"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt"/>
-  </url>
+  <!-- Interactive SEO Guide 3: Dog Vaccination Schedule -->
+  <url><loc>https://trotkin.com/dog-vaccination-schedule</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-vaccination-schedule"/></url>
+  <url><loc>https://trotkin.com/fr/dog-vaccination-schedule</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-vaccination-schedule"/></url>
+  <url><loc>https://trotkin.com/es/dog-vaccination-schedule</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-vaccination-schedule"/></url>
+  <url><loc>https://trotkin.com/de/dog-vaccination-schedule</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-vaccination-schedule"/></url>
+  <url><loc>https://trotkin.com/it/dog-vaccination-schedule</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-vaccination-schedule"/></url>
+  <url><loc>https://trotkin.com/pt/dog-vaccination-schedule</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-vaccination-schedule"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-vaccination-schedule"/></url>
 
-  <!-- Portuguese Landing Page -->
-  <url>
-    <loc>https://trotkin.com/pt</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/en"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt"/>
-  </url>
+  <!-- Interactive SEO Guide 4: Dog Sitter Checklist -->
+  <url><loc>https://trotkin.com/dog-sitter-checklist</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-sitter-checklist"/></url>
+  <url><loc>https://trotkin.com/fr/dog-sitter-checklist</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-sitter-checklist"/></url>
+  <url><loc>https://trotkin.com/es/dog-sitter-checklist</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-sitter-checklist"/></url>
+  <url><loc>https://trotkin.com/de/dog-sitter-checklist</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-sitter-checklist"/></url>
+  <url><loc>https://trotkin.com/it/dog-sitter-checklist</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-sitter-checklist"/></url>
+  <url><loc>https://trotkin.com/pt/dog-sitter-checklist</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="x-default" href="https://trotkin.com/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="en" href="https://trotkin.com/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="fr" href="https://trotkin.com/fr/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="es" href="https://trotkin.com/es/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="de" href="https://trotkin.com/de/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="it" href="https://trotkin.com/it/dog-sitter-checklist"/><xhtml:link rel="alternate" hreflang="pt" href="https://trotkin.com/pt/dog-sitter-checklist"/></url>
 
-  <!-- Privacy Policy (Google Play Data Safety) -->
-  <url>
-    <loc>https://trotkin.com/privacy</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Account & Data Deletion Portal (Google Play Mandatory Policy) -->
-  <url>
-    <loc>https://trotkin.com/delete-account</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Terms of Service & Legal Notices -->
-  <url>
-    <loc>https://trotkin.com/terms</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Contact, DPO & AdMob Transparency -->
-  <url>
-    <loc>https://trotkin.com/contact</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
+  <!-- Legal & Support Pages -->
+  <url><loc>https://trotkin.com/privacy</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://trotkin.com/delete-account</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://trotkin.com/terms</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://trotkin.com/contact</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
