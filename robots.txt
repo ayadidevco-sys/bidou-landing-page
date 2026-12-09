@@ -1,4 +1,4 @@
-# Trotkin Companion — robots.txt for Google Search Console & Google AdMob
+# Trotkin Companion — robots.txt for Search Engines, AI Search & Google AdMob
 User-agent: *
 Disallow: /cdn-cgi/
 Allow: /
@@ -18,5 +18,30 @@ User-agent: AdsBot-Google
 Disallow: /cdn-cgi/
 Allow: /
 Allow: /app-ads.txt
+
+# Explicit AI Search & LLM Assistant Crawler Policy
+User-agent: OAI-SearchBot
+Disallow: /cdn-cgi/
+Allow: /
+
+User-agent: ChatGPT-User
+Disallow: /cdn-cgi/
+Allow: /
+
+User-agent: PerplexityBot
+Disallow: /cdn-cgi/
+Allow: /
+
+User-agent: ClaudeBot
+Disallow: /cdn-cgi/
+Allow: /
+
+User-agent: GPTBot
+Disallow: /cdn-cgi/
+Allow: /
+
+User-agent: Google-Extended
+Disallow: /cdn-cgi/
+Allow: /
 
 Sitemap: https://trotkin.com/sitemap.xml

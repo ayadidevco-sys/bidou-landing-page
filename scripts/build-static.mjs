@@ -8,6 +8,7 @@ const outDir = join(root, 'dist');
 
 const entries = [
   'index.html',
+  '404.html',
   'privacy.html',
   'delete-account.html',
   'terms.html',
@@ -16,10 +17,13 @@ const entries = [
   'puppy-potty-training.html',
   'dog-vaccination-schedule.html',
   'dog-sitter-checklist.html',
+  'dog-walking-guide.html',
+  'dog-vet-signs.html',
   'app-ads.txt',
   'robots.txt',
   'sitemap.xml',
   'site.webmanifest',
+  'e7b49a1c3f8d4e2a9b6c1d8f5a3e7b24.txt',
   'favicon.svg',
   'favicon.png',
   'favicon.ico',
@@ -28,6 +32,7 @@ const entries = [
   '_headers',
   'translations.js',
   'guides-translations.js',
+  'css',
   'images',
 ];
 
@@ -189,7 +194,7 @@ function preRenderGuidePage(baseHtml, t, lang, slug, guideKey) {
 
   // Update internal guide & home cross-links to stay inside this language
   html = html.replace(/href="\/en"/g, `href="${homePath}"`);
-  for (const s of ['dog-water-calculator', 'puppy-potty-training', 'dog-vaccination-schedule', 'dog-sitter-checklist']) {
+  for (const s of ['dog-water-calculator', 'puppy-potty-training', 'dog-vaccination-schedule', 'dog-sitter-checklist', 'dog-walking-guide', 'dog-vet-signs']) {
     html = html.replace(new RegExp(`href="/${s}"`, 'g'), `href="/${lang}/${s}"`);
   }
 
@@ -232,6 +237,8 @@ const guideSpecs = [
   ['puppy-potty-training', 'pottyGuide'],
   ['dog-vaccination-schedule', 'vaccineGuide'],
   ['dog-sitter-checklist', 'sitterGuide'],
+  ['dog-walking-guide', 'walkGuide'],
+  ['dog-vet-signs', 'vetGuide'],
 ];
 
 for (const [slug, guideKey] of guideSpecs) {

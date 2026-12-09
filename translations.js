@@ -1732,8 +1732,8 @@ const translations = {
   const seoUpgrades = {
     fr: {
       seo: {
-        title: "Trotkin : Suivi Chien & Santé — Propreté Chiot, Balades, Repas & Carnet de Vaccins",
-        description: "Trotkin est l'application gratuite de suivi chien et carnet de santé en famille : apprentissage de la propreté du chiot, balades, rations de croquettes, hydratation et rappels de vaccins sur Android."
+        title: "Trotkin : Suivi Chien, Propreté Chiot & Carnet de Vaccins",
+        description: "Application Android gratuite de suivi chien en famille : propreté du chiot, balades, rations, hydratation et carnet de vaccination numérique partagé."
       },
       hero: {
         title: "Trotkin : L'application de suivi chien, propreté chiot & carnet de santé en famille",
@@ -1767,8 +1767,8 @@ const translations = {
     },
     en: {
       seo: {
-        title: "Trotkin: Dog Care & Health Log — Puppy Potty, Walks, Meals, Water & Vaccine Tracker",
-        description: "Trotkin is the calm, all-in-one dog care tracker and health log for families. Track daily dog walks, puppy potty training, meal portions, water intake, and digital vaccination records together on Android."
+        title: "Trotkin: Dog Care, Puppy Potty & Vaccine Log for Families",
+        description: "Free family dog care tracker & health log on Android: track puppy potty training, daily walks, meal portions, water intake, and vaccination reminders."
       },
       hero: {
         title: "Trotkin: The All-in-One Dog Care Tracker & Family Health Log",
@@ -1802,8 +1802,8 @@ const translations = {
     },
     es: {
       seo: {
-        title: "Trotkin: Cuidado de tu Perro — Paseos, Pipí de Cachorro, Comidas y Cartilla de Vacunas",
-        description: "Trotkin es la app gratuita de cuidado de perros y registro de salud en familia: paseos diarios, control de pipí del cachorro, comidas, agua y cartilla de vacunación en Android."
+        title: "Trotkin: Cuidado de tu Perro, Cachorro y Cartilla Vacunas",
+        description: "App gratuita de cuidado de perros en familia: paseos diarios, pipí del cachorro, comidas, agua y cartilla de vacunación compartida para Android."
       },
       hero: {
         title: "Trotkin: App de cuidado de tu perro, rutina de cachorro y cartilla de salud en familia",
@@ -1837,8 +1837,8 @@ const translations = {
     },
     de: {
       seo: {
-        title: "Trotkin: Hundepflege & Alltag — Gassi, Stubenreinheit Welpe, Futter & Digitaler Impfpass",
-        description: "Trotkin ist die kostenlose Hundepflege-App für Familien: Gassi-Tracker, Stubenreinheit beim Welpen, Futter- & Wasser-Protokoll sowie digitaler Impfpass für Android."
+        title: "Trotkin: Hundepflege, Stubenreinheit & Digitaler Impfpass",
+        description: "Kostenlose Hundepflege-App für Familien: Gassi-Tracker, Stubenreinheit beim Welpen, Futter- & Wasserprotokoll sowie digitaler Impfpass für Android."
       },
       hero: {
         title: "Trotkin: Die Hundepflege-App für Gassi, Stubenreinheit & digitalen Impfpass in der Familie",
@@ -1872,8 +1872,8 @@ const translations = {
     },
     it: {
       seo: {
-        title: "Trotkin: Cura Cane e Vaccini — Passeggiate, Bisogni Cucciolo, Pasti e Libretto Sanitario",
-        description: "Trotkin è l'app gratuita per la cura del cane e libretto vaccini in famiglia: monitora passeggiate, educazione ai bisogni del cucciolo, pasti e idratazione su Android."
+        title: "Trotkin: Cura Cane, Bisogni Cucciolo & Libretto Vaccini",
+        description: "App Android gratuita per la cura del cane in famiglia: passeggiate, bisogni del cucciolo, pasti, acqua e libretto vaccinazioni condiviso in tempo reale."
       },
       hero: {
         title: "Trotkin: L'app per la cura del cane, bisogni del cucciolo e libretto vaccini in famiglia",
@@ -1907,8 +1907,8 @@ const translations = {
     },
     pt: {
       seo: {
-        title: "Trotkin: Cuidados com seu Cão — Passeios, Xixi do Filhote, Ração e Carteira de Vacinas",
-        description: "Trotkin é o aplicativo gratuito de cuidados com seu cão e carteira de vacinas em família: registre passeios, treino de xixi do filhote, refeições e água no Android."
+        title: "Trotkin: Cuidados com Cão, Xixi Filhote & Vacinas Família",
+        description: "App gratuito de cuidados com seu cão em família: registre passeios, treino de xixi do filhote, refeições, água e carteira de vacinas no Android."
       },
       hero: {
         title: "Trotkin: O aplicativo de cuidados com seu cão, rotina do filhote e carteira de vacinas em família",
@@ -1998,7 +1998,8 @@ const translations = {
       },
       cta: {
         title: "Téléchargez Trotkin : Suivi Chien, Propreté Chiot & Carnet de Santé",
-        subtitle: "Installez gratuitement Trotkin sur Google Play Store pour suivre les balades, les besoins du chiot, les repas, l'eau fraîche et le carnet de vaccination en famille."
+        subtitle: "Installez gratuitement Trotkin sur Google Play Store pour suivre les balades, les besoins du chiot, les repas, l'eau fraîche et le carnet de vaccination en famille.",
+        mapsHint: "Google Maps en 1 geste : vétérinaires, toiletteurs & animaleries proches"
       }
     },
     en: {
@@ -2041,7 +2042,8 @@ const translations = {
       },
       cta: {
         title: "Download Trotkin: Free Dog Care Tracker & Family Health Log",
-        subtitle: "Get Trotkin for free on Google Play Store to track puppy potty habits, daily dog walks, meal portions, water intake, and vaccination records together with your family."
+        subtitle: "Get Trotkin for free on Google Play Store to track puppy potty habits, daily dog walks, meal portions, water intake, and vaccination records together with your family.",
+        mapsHint: "One-tap Google Maps: find vets, groomers & pet stores nearby"
       }
     },
     es: {
@@ -2076,7 +2078,8 @@ const translations = {
       },
       cta: {
         title: "Descarga Trotkin: Cuidado de tu Perro y Cartilla de Salud",
-        subtitle: "Instala Trotkin gratis en Google Play Store para registrar paseos, pipí del cachorro, comidas, agua y vacunas en familia."
+        subtitle: "Instala Trotkin gratis en Google Play Store para registrar paseos, pipí del cachorro, comidas, agua y vacunas en familia.",
+        mapsHint: "Google Maps en un toque: veterinarios, peluquerías y tiendas cerca"
       }
     },
     de: {
@@ -2111,7 +2114,8 @@ const translations = {
       },
       cta: {
         title: "Trotkin herunterladen: Hundepflege, Stubenreinheit & Impfpass",
-        subtitle: "Laden Sie Trotkin kostenlos im Google Play Store herunter und verfolgen Sie Gassi, Futter, Wasser und Impfungen gemeinsam in der Familie."
+        subtitle: "Laden Sie Trotkin kostenlos im Google Play Store herunter und verfolgen Sie Gassi, Futter, Wasser und Impfungen gemeinsam in der Familie.",
+        mapsHint: "Mit 1 Tipp zu Google Maps: Tierärzte, Hundesalons & Zoohandlungen"
       }
     },
     it: {
@@ -2146,7 +2150,8 @@ const translations = {
       },
       cta: {
         title: "Scarica Trotkin: Cura Cane, Bisogni Cucciolo e Libretto Vaccini",
-        subtitle: "Installa Trotkin gratis su Google Play Store per monitorare passeggiate, bisogni, pasti, acqua e vaccini in famiglia."
+        subtitle: "Installa Trotkin gratis su Google Play Store per monitorare passeggiate, bisogni, pasti, acqua e vaccini in famiglia.",
+        mapsHint: "Google Maps con 1 tocco: veterinari, toelettatori e negozi vicini"
       }
     },
     pt: {
@@ -2181,7 +2186,8 @@ const translations = {
       },
       cta: {
         title: "Baixe o Trotkin: Cuidados com seu Cão e Carteira de Vacinas",
-        subtitle: "Instale o Trotkin gratuitamente na Google Play Store para acompanhar passeios, xixi do filhote, refeições, água e vacinas em família."
+        subtitle: "Instale o Trotkin gratuitamente na Google Play Store para acompanhar passeios, xixi do filhote, refeições, água e vacinas em família.",
+        mapsHint: "Google Maps em 1 toque: veterinários, pet shops e banho e tosa perto"
       }
     }
   };

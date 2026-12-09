@@ -1,7 +1,11 @@
-# Domain canonicalization (www -> apex & http -> https)
-https://www.trotkin.com/*  https://trotkin.com/:splat  301
-http://www.trotkin.com/*   https://trotkin.com/:splat  301
-http://trotkin.com/*       https://trotkin.com/:splat  301
+# Domain & legacy .html canonicalization (single-hop where supported before Clean URLs)
+https://www.trotkin.com/index.html  https://trotkin.com/       301
+https://trotkin.com/index.html      https://trotkin.com/       301
+https://www.trotkin.com/*.html      https://trotkin.com/:splat 301
+https://trotkin.com/*.html          https://trotkin.com/:splat 301
+https://www.trotkin.com/*           https://trotkin.com/:splat 301
+http://www.trotkin.com/*            https://trotkin.com/:splat 301
+http://trotkin.com/*                https://trotkin.com/:splat 301
 
 # Cloudflare Pages clean URL & localized slug redirects for Trotkin
 /privacy-policy       /privacy        301
